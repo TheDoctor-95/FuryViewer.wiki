@@ -1,1 +1,1 @@
-Welcome to the FuryViewer wiki!
+Very Very Scary
