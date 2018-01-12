@@ -47,5 +47,7 @@ That will solve any compilation problems and then you can re run the project.
 
 
  ——— EXTRA DOCUMENTATION ———
+
 http://www.jhipster.tech/entities-filtering/   ——>  theory on how the filtering works
+
 http://docs.jboss.org/hibernate/orm/current/topical/html_single/metamodelgen/MetamodelGenerator.html ——> theory on how the metamodel works
