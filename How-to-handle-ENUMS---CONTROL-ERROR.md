@@ -21,22 +21,22 @@ Thats the whole class for anyone that wants to check it out.
 
 But we are going to centers around the Mapping that controls our query.
 
-@GetMapping("/artist-types-name/{artistTypeStr}")
-    @Timed
-    public ResponseEntity<List<Artist>> findArtistByArtistType(@PathVariable String artistTypeStr) {
-        log.debug("REST request to get ArtistType : {}", artistTypeStr);
-        try {
-            ArtistTypeEnum ate = ArtistTypeEnum.valueOf(artistTypeStr.toUpperCase());
-            ArtistType artistType = artistTypeRepository.findByName(ate);
+# @GetMapping("/artist-types-name/{artistTypeStr}")
+#     @Timed
+#     public ResponseEntity<List<Artist>> findArtistByArtistType(@PathVariable String artistTypeStr) {
+#         log.debug("REST request to get ArtistType : {}", artistTypeStr);
+#         try {
+#             ArtistTypeEnum ate = ArtistTypeEnum.valueOf(artistTypeStr.toUpperCase());
+#             ArtistType artistType = artistTypeRepository.findByName(ate);
 
-            List<Artist> artists = artistRepository.findArtistByArtistType(artistType);
-            return ResponseUtil.wrapOrNotFound(Optional.ofNullable(artists));
-        } catch (IllegalArgumentException e) {
+#             List<Artist> artists = artistRepository.findArtistByArtistType(artistType);
+#             return ResponseUtil.wrapOrNotFound(Optional.ofNullable(artists));
+#         } catch (IllegalArgumentException e) {
 
-            throw new BadRequestAlertException(e.getMessage(), ENTITY_NAME, e.getLocalizedMessage());
+#             throw new BadRequestAlertException(e.getMessage(), ENTITY_NAME, e.getLocalizedMessage());
 
-        }
-    }
+#         }
+#     }
 
 
 Whats important in this example is the try and catch that will control the errors and deliver a proper message to the front end, not only is controlling that it doesn't matter if the user enters the text in lower or upper case but also the Exception that will control the error, the catch haves the whole description of it, this is the proper way to handle an error so the front end knows exactly what is going wrong without having to check within the backend. This will be a more proper way to work within the API to make it more error proof and easy to work with. 
