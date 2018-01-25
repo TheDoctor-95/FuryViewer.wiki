@@ -5,11 +5,7 @@ This example follows the query made to find an entity by searching for a field t
 
 This is the example of the query in the repository, the request is to get all artists that belong to certain type.
 
-Artist entity
-
 [Artist Entity](https://github.com/TheDoctor-95/FuryViewer/blob/master/src/main/java/com/furyviewer/domain/Artist.java)
-
-ArtistType entity
 
 [ArtistType entity](https://github.com/TheDoctor95/FuryViewer/blob/master/src/main/java/com/furyviewer/domain/ArtistType.java)
 
