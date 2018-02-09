@@ -15,7 +15,7 @@ scratch and with the original attributes
 Add a new field to the entity - yes or not option-
 Add name of the field - type name
 Add type of the field - select data type
-Do you want to add validation rules to your field? No (ask why…)
+Do you want to add validation rules to your field? 
 
 —> After creating all the entity attributes the next step is to create its relationships
 
