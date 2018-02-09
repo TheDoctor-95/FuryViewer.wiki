@@ -256,3 +256,5 @@ public class MovieBCriteria implements Serializable {
 [JHipster official documentation](http://www.jhipster.tech/entities-filtering/)
 
 [Hibernate official documentation](http://docs.jboss.org/hibernate/orm/current/topical/html_single/metamodelgen/MetamodelGenerator.html)
+
+From @Whoger with love to all the Jhipsters around ^^
