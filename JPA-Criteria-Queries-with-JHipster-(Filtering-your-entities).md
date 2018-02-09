@@ -257,4 +257,4 @@ public class MovieBCriteria implements Serializable {
 
 [Hibernate official documentation](http://docs.jboss.org/hibernate/orm/current/topical/html_single/metamodelgen/MetamodelGenerator.html)
 
-From @Whoger with love to all the Jhipsters around ^^
+From [Whoger](https://github.com/Whoger) with love to all the Jhipsters around ^^
