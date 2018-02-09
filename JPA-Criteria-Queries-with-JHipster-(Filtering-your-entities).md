@@ -14,11 +14,11 @@ JHipster generated pom.xml includes this:
 
  ```xml
 <!-- For JPA static metamodel generation -->
-                        <path>
-                            <groupId>org.hibernate</groupId>
-                            <artifactId>hibernate-jpamodelgen</artifactId>
-                            <version>${hibernate.version}</version>
-                        </path>
+<path>
+   <groupId>org.hibernate</groupId>
+   <artifactId>hibernate-jpamodelgen</artifactId>
+   <version>${hibernate.version}</version>
+</path>
  ```
 
 You can see the configuration in our project:
